@@ -1,16 +1,64 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Employee Details Navigation
 
-Currently, two official plugins are available:
+## Project Overview
+Employee Details Navigation is a React-based web application that displays employee information and allows users to navigate to individual employee details pages.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Displays five sample employees.
+- View Details link for every employee.
+- Separate employee details page.
+- Dynamic employee ID in URL.
+- Uses React Router DOM for navigation.
+- Uses useParams() to retrieve employee ID.
+- Displays employee name, role, department, email, and salary.
+- Responsive and clean user interface.
 
-## React Compiler
+## Technologies Used
+- React.js
+- JavaScript
+- HTML
+- CSS
+- React Router DOM
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
+src/
+- components/
+  - EmployeeList.jsx
+- pages/
+  - EmployeeDetails.jsx
+- App.jsx
+- App.css
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   git clone https://github.com/dharshadharsha2823-sudo/employee-details-navigation.git
+
+2. Navigate to the project folder:
+
+   cd employee-details-navigation
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+## How It Works
+
+- The home page displays all employees.
+- Click the View Details link to view individual employee information.
+- The employee ID is passed through the URL.
+- useParams() retrieves the employee ID.
+- The matching employee information is displayed.
+
+## Author
+Dharshan M
+
+## GitHub Repository
+https://github.com/dharshadharsha2823-sudo/employee-details-navigation
